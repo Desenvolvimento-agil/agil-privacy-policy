@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Políticas de Privacidade | Ágil Sistemas</title>
+  <title>Políticas e Termos | Ágil Sistemas</title>
   <style>
     :root {
       --bg: #f5f7fa;
@@ -11,6 +11,7 @@
       --text: #1c2430;
       --muted: #526074;
       --accent: #0f5da8;
+      --accent-soft: #e8f1fa;
       --border: #dde4ee;
     }
 
@@ -21,6 +22,7 @@
         --text: #e8eef6;
         --muted: #9aa8bc;
         --accent: #4aa3f0;
+        --accent-soft: #1b2c3f;
         --border: #273242;
       }
     }
@@ -68,20 +70,11 @@
     }
 
     .app-card {
-      display: block;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 20px 22px;
-      text-decoration: none;
-      color: inherit;
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-
-    .app-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
     }
 
     .app-card h2 {
@@ -98,8 +91,29 @@
     }
 
     .app-card p {
-      margin: 0;
+      margin: 0 0 14px;
       font-size: 0.95rem;
+    }
+
+    .doc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .doc-link {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+    }
+
+    .doc-link:hover {
+      text-decoration: underline;
     }
 
     footer {
@@ -112,17 +126,21 @@
 </head>
 <body>
   <header>
-    <h1>Políticas de Privacidade</h1>
+    <h1>Políticas de Privacidade e Termos de Serviço</h1>
     <p>Ágil Sistemas / EAS Automação</p>
   </header>
 
   <main>
     <div class="card-list">
-      <a class="app-card" href="./flex-estoque/">
+      <section class="app-card">
         <h2>Flex Estoque</h2>
         <div class="pkg">br.inf.agilsistemas.flex_estoque</div>
         <p>Aplicativo de consulta, contagem e ajuste de estoque integrado ao Flex Trade na rede local.</p>
-      </a>
+        <div class="doc-links">
+          <a class="doc-link" href="./flex-estoque/">Política de Privacidade</a>
+          <a class="doc-link" href="./flex-estoque/termos/">Termos de Serviço</a>
+        </div>
+      </section>
     </div>
   </main>
 
