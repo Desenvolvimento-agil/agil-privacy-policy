@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade - Flex Estoque | Ágil Sistemas</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --text: #1c2430;
+      --muted: #526074;
+      --accent: #0f5da8;
+      --accent-soft: #e8f1fa;
+      --border: #dde4ee;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f141b;
+        --surface: #171e28;
+        --text: #e8eef6;
+        --muted: #9aa8bc;
+        --accent: #4aa3f0;
+        --accent-soft: #1b2c3f;
+        --border: #273242;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f539a, #1684c6);
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.98rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .meta {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 16px 32px;
+    }
+
+    @media (max-width: 600px) {
+      article {
+        padding: 22px 18px;
+      }
+
+      header h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Política de Privacidade</h1>
+    <p>Flex Estoque (br.inf.agilsistemas.flex_estoque) &middot; Ágil Sistemas / EAS Automação</p>
+  </header>
+
+  <main>
+    <article>
+      <span class="meta">Última atualização: 29 de dezembro de 2026</span>
+
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>Flex Estoque</strong>,
+        desenvolvido por <strong>Ágil Sistemas / EAS Automação</strong>, trata informações e
+        permissões no dispositivo do usuário.
+      </p>
+
+      <h2>1. Funcionamento em rede local</h2>
+      <p>
+        O <strong>Flex Estoque</strong> é um aplicativo corporativo voltado à consulta, contagem e
+        ajuste de estoque conectado diretamente ao banco de dados PostgreSQL do sistema
+        <strong>Flex Trade</strong> instalado na rede local da própria empresa cliente.
+      </p>
+      <p>
+        O aplicativo não envia dados operacionais, credenciais ou informações pessoais para
+        servidores externos da desenvolvedora nem para serviços de terceiros.
+      </p>
+
+      <h2>2. Dados tratados e armazenamento local</h2>
+      <p>
+        Para o funcionamento do aplicativo, são armazenados apenas localmente no dispositivo:
+      </p>
+      <ul>
+        <li>
+          <strong>Configuração de conexão:</strong> endereço IP/host, porta, nome do banco de dados
+          e credenciais de acesso ao PostgreSQL local configurado pelo cliente.
+        </li>
+        <li>
+          <strong>Sessão do usuário:</strong> nome de usuário e credencial de acesso ao Flex Trade,
+          empresa ativa e preferência de tema visual.
+        </li>
+      </ul>
+      <p>
+        Essas informações ficam protegidas no armazenamento seguro do Android com criptografia
+        (AES-GCM-256) e podem ser removidas a qualquer momento ao sair da conta, reconfigurar o
+        servidor ou desinstalar o aplicativo.
+      </p>
+
+      <h2>3. Permissões solicitadas pelo aplicativo</h2>
+      <ul>
+        <li>
+          <strong>Câmera (CAMERA):</strong> utilizada exclusivamente para leitura de códigos de
+          barras (EAN) de produtos durante a busca e conferência de estoque. O aplicativo não
+          captura, salva nem transmite fotos ou vídeos.
+        </li>
+        <li>
+          <strong>Wi-Fi, estado da rede e localização (ACCESS_WIFI_STATE, ACCESS_NETWORK_STATE, ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):</strong>
+          utilizadas exclusivamente para identificar a rede Wi-Fi ativa e localizar o servidor
+          PostgreSQL do Flex Trade na rede local (o sistema operacional Android exige permissão de
+          localização para leitura do nome/SSID da rede Wi-Fi). A localização geográfica do usuário
+          não é coletada, armazenada nem compartilhada.
+        </li>
+        <li>
+          <strong>Rede (INTERNET):</strong> utilizada exclusivamente para comunicação direta com o
+          servidor PostgreSQL do Flex Trade na rede local configurada pela empresa.
+        </li>
+      </ul>
+
+      <h2>4. Compartilhamento de dados com terceiros</h2>
+      <p>
+        O aplicativo não coleta telemetria de rastreamento, não exibe anúncios e não compartilha,
+        vende ou transfere dados de usuários a terceiros.
+      </p>
+
+      <h2>5. Segurança e LGPD</h2>
+      <p>
+        Os registros de produtos, saldos e ajustes de estoque pertencem exclusivamente à empresa
+        controladora do servidor Flex Trade onde o aplicativo se conecta, sendo tratados em
+        conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 &ndash; LGPD).
+      </p>
+      <p>
+        Caso deseje solicitar a exclusão de dados armazenados no servidor da empresa, entre em
+        contato diretamente com o administrador do sistema Flex Trade da sua organização. Os dados
+        armazenados no aparelho são apagados imediatamente ao encerrar a sessão ou desinstalar o
+        aplicativo.
+      </p>
+
+      <h2>6. Alterações nesta política</h2>
+      <p>
+        Esta política pode ser atualizada periodicamente para refletir melhorias no aplicativo ou
+        requisitos legais. A data da última revisão estará sempre indicada no topo desta página.
+      </p>
+
+      <h2>7. Contato</h2>
+      <p>
+        Em caso de dúvidas sobre esta Política de Privacidade ou sobre o aplicativo
+        <strong>Flex Estoque</strong>, entre em contato com o suporte da
+        <strong>Ágil Sistemas / EAS Automação</strong> através dos canais oficiais de atendimento
+        em <a href="https://agilsistemas.inf.br">agilsistemas.inf.br</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Ágil Sistemas / EAS Automação. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
